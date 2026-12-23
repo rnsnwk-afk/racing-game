@@ -1,0 +1,18 @@
+{
+  "name": "Закат — гонка на время",
+  "short_name": "Закат",
+  "description": "Аркадная гонка: пять мест от пляжа до снежного перевала, обгоны впритирку, заносы, ускоритель и гараж.",
+  "lang": "ru",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ff4f8b",
+  "theme_color": "#ff4f8b",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

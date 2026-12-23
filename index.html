@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Закат — гонка на время</title>
+<meta name="claude:search" content="Аркадная гонка в браузере в духе игровых автоматов: дорога с холмами, пять мест, плотный поток машин, серии обгонов, занос наполняет ускоритель, монеты открывают новые машины. Играется пальцами и с клавиатуры.">
+<meta name="description" content="Аркадная гонка: пять мест от пляжа до снежного перевала, обгоны впритирку, заносы, ускоритель и гараж.">
+<meta property="og:title" content="Закат — гонка на время">
+<meta property="og:description" content="Аркадная гонка: пять мест от пляжа до снежного перевала, обгоны впритирку, заносы, ускоритель и гараж.">
+<meta name="theme-color" content="#ff4f8b">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&family=Unbounded:wght@800&display=swap">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="play.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main class="view">
+<canvas aria-label="Дорога"></canvas>
+<header class="hud"><div class="box1"><span class="pts">0</span><span class="gold">0</span></div><span class="sp"></span><button type="button" class="ib" id="sound"></button><button type="button" class="ib" id="pause"></button></header>
+<div class="time" aria-label="Осталось секунд">0</div>
+<div class="speed" aria-hidden="true"><b class="kmh">0</b>км/ч</div>
+<button type="button" class="pad touch" id="left" aria-label="Влево"></button><button type="button" class="pad touch" id="right" aria-label="Вправо"></button>
+<button type="button" class="pad touch" id="brake">Тормоз</button><button type="button" class="pad touch" id="boost" aria-label="Ускоритель">НИТРО</button>
+<section class="cover" hidden></section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
